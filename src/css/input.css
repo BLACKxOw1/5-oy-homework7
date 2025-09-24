@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.backimg {
+  background-image: url('../images/main/Sliders.svg');
+  background-size: cover;
+  background-position: center;
+}
+
+.active-category {
+  color: #FF6633 !important;
+}

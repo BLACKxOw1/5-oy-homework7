@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories</title>
+  <link rel="stylesheet" href="../../css/output.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+  <script src="../../js/csript.js" defer></script>
+</head>
+
+<body class="font-[Rubik] bg-[#FBF8EC]">
+
+  <header class="drop-shadow-sm shadow-gray-400 bg-white">
+
+    <div class="container w-[1208px] flex items-center justify-between h-[72px] m-auto">
+
+      <div class="flex items-center">
+        <img src="../../images/product/logo.svg" alt="Logo" class="h-10">
+      </div>
+
+      <div>
+        <button onclick="getCatalog()"
+          class="flex items-center gap-2 bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition cursor-pointer">
+          <img src="../../images/product/menu.svg" alt="Menu" class="w-5 h-5">
+          <span>Каталог</span>
+        </button>
+      </div>
+
+      <div class="relative w-[400px]">
+        <input type="text" placeholder="Найти товар" class="w-[400px] border rounded-lg pl-4 pr-10 py-2
+               focus:ring-2 focus:ring-green-500 border-green-500 
+               outline-none transition">
+        <button class="absolute inset-y-0 right-3 flex items-center text-gray-500 hover:text-green-600 transition">
+          <img src="../../images/product/search.svg" alt="Search" class="w-5 h-5 cursor-pointer">
+        </button>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <div class="flex flex-col items-center">
+          <img src="../../images/product/Frame 211.svg" alt="" class="h-[24px] w-[24px] cursor-pointer">
+          <a href="#" class="text-sm text-gray-600 hover:text-black">Избранное</a>
+        </div>
+        <div class="flex flex-col items-center">
+          <img src="../../images/product/Frame 211 (1).svg" alt="" class="h-[24px] w-[24px] cursor-pointer">
+          <a href="#" class="text-sm text-gray-600 hover:text-black">Продукты</a>
+        </div>
+        <div class="flex flex-col items-center">
+          <a href="../market/index.html" target="_blank" class="flex flex-col items-center">
+            <img src="../../images/main/Frame 211 (2).svg" alt="Корзина" class="h-[24px] w-[24px] cursor-pointer">
+            <span class="text-sm text-gray-600 hover:text-black">Корзина</span>
+          </a>
+        </div>
+        <div class="flex items-center gap-2 cursor-pointer">
+          <img src="../../images/product/avatar.svg" alt="Avatar" class="w-8 h-8 rounded-full">
+          <span class="text-sm">Алексей</span>
+        </div>
+      </div>
+
+    </div>
+
+  </header>
+
+  <nav id="catalogMenu"
+    class="hidden h-[250px] bg-white shadow-lg rounded-s drop-shadow-lg w-full z-20 shadow-[#00000026] flex absolute">
+    <div class="container w-[1208px] m-auto flex justify-between">
+      <ul>
+        <li onclick="getBgColor(this)" data-category="milk"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Молоко, сыр, яйцо
+        </li>
+        <li onclick="getBgColor(this)" data-category="bread"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Хлеб
+        </li>
+        <li onclick="getBgColor(this)" data-category="fruits"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Фрукты и овощи
+        </li>
+        <li onclick="getBgColor(this)" data-category="frozen"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Замороженные продукты
+        </li>
+      </ul>
+
+      <ul>
+        <li onclick="getBgColor(this)" data-category="drinks"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Напитки
+        </li>
+        <li onclick="getBgColor(this)" data-category="sweets"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Кондитерские изделия
+        </li>
+        <li onclick="getBgColor(this)" data-category="tea"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Чай, кофе
+        </li>
+      </ul>
+
+      <ul>
+        <li onclick="getBgColor(this)" data-category="grocery"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Бакалея
+        </li>
+        <li onclick="getBgColor(this)" data-category="healthy"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Здоровое питание
+        </li>
+        <li onclick="getBgColor(this)" data-category="pets"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Зоотовары
+        </li>
+      </ul>
+
+      <ul>
+        <li onclick="getBgColor(this)" data-category="nonfood"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Непродовольственные товары
+        </li>
+        <li onclick="getBgColor(this)" data-category="babyfood"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Детское питание
+        </li>
+        <li onclick="getBgColor(this)" data-category="meat"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Мясо, птица, колбаса
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <nav class="container w-[1208px] m-auto pt-[25px]">
+      <div class="flex items-center gap-[16px]">
+        <a href="../main/index.html" target="_blank"
+          class="font-rubik font-normal text-xs leading-[150%] tracking-normal text-[#414141] cursor-pointer">Главная
+        </a>
+        <div><img src="../../images/catalog/chevron-right.svg" alt=""></div>
+        <a href=""
+          class="font-rubik font-normal text-xs leading-[150%] tracking-normal text-[#8F8F8F] cursor-pointer">Каталог
+        </a>
+      </div>
+    </nav>
+
+    <nav class="container w-[1208px] m-auto pt-[25px]">
+      <div class="font-[Rubik] font-bold text-[36px] leading-[150%] tracking-[0]">Каталог</div>
+    </nav>
+
+    <section class="container w-[1208px] m-auto pt-[60px]">
+      <div class="flex justify-between items-center">
+        <a href="../category/index.html" target="_blank" class="relative cursor-pointer">
+          <img src="../../images/catalog/img.svg" alt="" class="w-[584px] h-[200px] opacity-100 rounded-[4px] rotate-0">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Молоко, сыр, яйцо
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (1).svg" alt=""
+            class="w-[272px] h-[200px] opacity-100 rounded-[4px] rotate-0">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#FF6633] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Хлеб
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (2).svg" alt=""
+            class="w-[272px] h-[200px] opacity-100 rounded-[4px] rotate-0">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Фрукты и овощи
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <section class="container w-[1208px] m-auto pt-[40px]">
+      <div class="flex justify-between items-center">
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (3).svg" alt="" class="w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Хлеб
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (4).svg" alt=""
+            class="relative w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Напитки
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (5).svg" alt=""
+            class="relative w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Кондитерские изделия
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (6).svg" alt=""
+            class="relative w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Чай, кофе
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <section class="container w-[1208px] m-auto pt-[40px]">
+      <div class="flex justify-between items-center">
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (7).svg" alt="" class="w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Бакалея
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (8).svg" alt=""
+            class="relative w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Здоровое питание
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (9).svg" alt=""
+            class="relative w-[584px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Зоотовары
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <section class="container w-[1208px] m-auto pt-[40px]">
+      <div class="flex justify-between items-center">
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (10).svg" alt="" class="w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Детское питание
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (11).svg" alt="" class="w-[584px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Мясо, птица, колбаса
+          </p>
+        </a>
+        <a class="relative cursor-pointer">
+          <img src="../../images/catalog/img (12).svg" alt="" class="w-[272px] h-[200px] opacity-100 rounded-[4px]">
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#70C05B] to-transparent"></div>
+          <p class="absolute bottom-2 left-2 text-white font-bold text-sm">
+            Непродовольственные <br>товары
+          </p>
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="h-[126px] flex flex-col bg-[#F9F4E2] mt-[80px]"
+    style="background-image: url('../../images/product/bg.svg');">
+
+    <div class="container w-[1208px] m-auto ">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center">
+          <div class="mr-[40px]">
+            <img src="../../images/product/lastlogo.svg" alt="">
+          </div>
+          <ul class="flex list-none gap-[40px] font-normal text-[11px] leading-[150%] text-[#414141] tracking-[0]">
+            <li class="cursor-pointer">О компании</li>
+            <li class="cursor-pointer">Контакты</li>
+            <li class="cursor-pointer">Вакансии</li>
+            <li class="cursor-pointer">Статьи</li>
+            <li class="cursor-pointer">Политика обработки персональных данных</li>
+          </ul>
+        </div>
+        <div class="flex items-center">
+          <div class="flex gap-[16px]">
+            <img src="../../images/product/instagram.svg" alt="" class="w-[24px] h-[24px]">
+            <img src="../../images/product/vkontakte.svg" alt="" class="w-[24px] h-[24px]">
+            <img src="../../images/product/facebook.svg" alt="" class="w-[24px] h-[24px]">
+            <img src="../../images/product/ok.svg" alt="" class="w-[24px] h-[24px]">
+          </div>
+          <div class="flex pl-[40px] pr-[8px]">
+            <img src="../../images/product/phone.svg" alt="">
+            <p>+998 (90) 777 33 33</p>
+          </div>
+        </div>
+      </div>
+      <div class="flex items-center justify-end pt-[16px]">
+        <p class="font-normal text-[11px] leading-[150%] text-[#414141] tracking-[0] pr-[8px]">Дизайн</p>
+        <img src="../../images/product/logo-zasovskiy-small-black.svg" alt="">
+      </div>
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

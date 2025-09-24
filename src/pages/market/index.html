@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Market</title>
+  <link rel="stylesheet" href="../../css/output.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+  <script src="../../js/csript.js" defer></script>
+</head>
+
+<body class="font-[Rubik] bg-[#FBF8EC]">
+
+  <header class="drop-shadow-sm shadow-gray-400 bg-white">
+
+    <div class="container w-[1208px] flex items-center justify-between h-[72px] m-auto">
+
+      <div class="flex items-center">
+        <img src="../../images/main/logo.svg" alt="Logo" class="h-10">
+      </div>
+
+      <div>
+        <button onclick="getCatalog()" ondblclick="window.open('../categories/index.html', '_blank')"
+          class="flex items-center gap-2 bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition cursor-pointer">
+          <img src="../../images/product/menu.svg" alt="Menu" class="w-5 h-5">
+          <span>Каталог</span>
+        </button>
+      </div>
+
+      <div class="relative w-[400px]">
+        <input type="text" placeholder="Найти товар" class="w-[400px] border rounded-lg pl-4 pr-10 py-2
+               focus:ring-2 focus:ring-green-500 border-green-500 
+               outline-none transition">
+        <button class="absolute inset-y-0 right-3 flex items-center text-gray-500 hover:text-green-600 transition">
+          <img src="../../images/main/search.svg" alt="Search" class="w-5 h-5 cursor-pointer">
+        </button>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <div class="flex flex-col items-center">
+          <img src="../../images/main/Frame 211.svg" alt="" class="h-[24px] w-[24px] cursor-pointer">
+          <a href="#" class="text-sm text-gray-600 hover:text-black">Избранное</a>
+        </div>
+        <div class="flex flex-col items-center">
+          <img src="../../images/main/Frame 211 (1).svg" alt="" class="h-[24px] w-[24px] cursor-pointer">
+          <a href="#" class="text-sm text-gray-600 hover:text-black">Продукты</a>
+        </div>
+        <div class="flex flex-col items-center">
+          <a href="" class="flex flex-col items-center">
+            <img src="../../images/market/shopping-cart-notice-num.svg" alt="Корзина"
+              class="h-[24px] w-[24px] cursor-pointer">
+            <span class="text-sm text-[#FF6633] hover:text-black">Корзина</span>
+          </a>
+        </div>
+        <div class="flex items-center gap-2 cursor-pointer">
+          <img src="../../images/main/avatar.svg" alt="Avatar" class="w-8 h-8 rounded-full">
+          <span class="text-sm">Алексей</span>
+        </div>
+      </div>
+
+    </div>
+
+  </header>
+
+  <nav id="catalogMenu"
+    class="hidden h-[250px] bg-white shadow-lg rounded-s drop-shadow-lg w-full z-20 shadow-[#00000026] flex absolute">
+    <div class="container w-[1208px] m-auto flex justify-between">
+      <ul>
+        <li onclick="getBgColor(this)" data-category="milk"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Молоко, сыр, яйцо
+        </li>
+        <li onclick="getBgColor(this)" data-category="bread"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Хлеб
+        </li>
+        <li onclick="getBgColor(this)" data-category="fruits"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Фрукты и овощи
+        </li>
+        <li onclick="getBgColor(this)" data-category="frozen"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Замороженные продукты
+        </li>
+      </ul>
+
+      <ul>
+        <li onclick="getBgColor(this)" data-category="drinks"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Напитки
+        </li>
+        <li onclick="getBgColor(this)" data-category="sweets"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Кондитерские изделия
+        </li>
+        <li onclick="getBgColor(this)" data-category="tea"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Чай, кофе
+        </li>
+      </ul>
+
+      <ul>
+        <li onclick="getBgColor(this)" data-category="grocery"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Бакалея
+        </li>
+        <li onclick="getBgColor(this)" data-category="healthy"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Здоровое питание
+        </li>
+        <li onclick="getBgColor(this)" data-category="pets"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Зоотовары
+        </li>
+      </ul>
+
+      <ul>
+        <li onclick="getBgColor(this)" data-category="nonfood"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Непродовольственные товары
+        </li>
+        <li onclick="getBgColor(this)" data-category="babyfood"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer pb-[24px]">
+          Детское питание
+        </li>
+        <li onclick="getBgColor(this)" data-category="meat"
+          class="font-bold text-[16px] text-[#414141] hover:text-[#FF6633] cursor-pointer">
+          Мясо, птица, колбаса
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <nav class="container w-[1208px] m-auto pt-[25px]">
+      <div class="flex items-center gap-[16px]">
+        <a href="../main/index.html" target="_blank"
+          class="font-rubik font-normal text-xs leading-[150%] tracking-normal text-[#414141] cursor-pointer">Главная
+        </a>
+        <div><img src="../../images/catalog/chevron-right.svg" alt=""></div>
+        <a href=""
+          class="font-rubik font-normal text-xs leading-[150%] tracking-normal text-[#8F8F8F] cursor-pointer">Корзина
+        </a>
+      </div>
+    </nav>
+
+    <nav class="container w-[1208px] m-auto pt-[25px] flex gap-[20px]">
+      <div class="font-[Rubik] font-bold text-[64px] leading-[150%] tracking-[0]">Корзина</div>
+      <div
+        class="w-[26px] h-[32px] rounded-[4px] bg-[#FF6633] text-white flex items-center justify-center cursor-alias">0
+      </div>
+    </nav>
+
+    <nav class="container w-[1208px] m-auto pt-[60px] flex gap-[40px]">
+      <button class="h-[32px] bg-transparent border-none flex items-center gap-[8px] text-[#606060] cursor-pointer">
+        <div class="w-[24px] h-[24px] bg-[#70C05B] rounded-[4px] text-white">-</div>Выделить всё
+      </button>
+      <button
+        class="h-[32px] bg-transparent border-none flex justify-center items-center text-[#FF6633] cursor-pointer">Удалить
+        выбранные</button>
+    </nav>
+
+    <section class="container w-[1208px] m-auto pt-[25px]">
+      <div class="felx">
+        <div class="flex h-[72px] bg-white items-center">
+          <img src="../../images/category/image.svg" alt="404" class="w-[80px] h-[60px]">
+          <div class="flex flex-col gap-[10px]">
+            <h2 class="text-[#414141] text-[16px] font-normal tracking-[0%] leading-[150%]">Комбайн КЗС-1218
+              «ДЕСНА-ПОЛЕСЬЕ GS12»</h2>
+            <div class="flex items-center gap-[8px]">
+              <p class="text-[#606060] text-[12px]">44,50 ₽</p>
+              <p class="text-[#414141] text-[12px]">за шт.</p>
+            </div>
+          </div>
+          <div class="w-[100px] h-[40px] bg-[#70C05B] rounded-[4px] flex items-center justify-evenly text-white">
+            <button class="text-4xl font-light">-</button>
+            <p class="text-[16px]">2</p>
+            <button class="text-3xl font-light">+</button>
+          </div>
+          <div class="text-[18px] font-bold text-[#414141] leading-[150%] tracking-[0%]">89,00 ₽</div>
+        </div>
+
+        <div>
+          <div class="max-w-[272px] ">
+            <div class="flex gap-[10px]">
+              <div id="toggle"
+                class="cursor-pointer w-[42px] pl-[2px] pr-[2px] h-[24px] rounded-[49px] bg-[#70C05B] flex items-center justify-start">
+                <div id="knob" class="w-[20px] h-[20px] bg-white rounded-[100px]"></div>
+              </div>
+              <div class="text-[#565656] text-[16px] leading-[150%] tracking-[0%]">
+                Списать 200 ₽
+              </div>
+            </div>
+            <div>
+              <div class="text-[#8F8F8F] text-[16px] leading-[150%] tracking-[0%] pt-[20px]">На карте накоплено 200 ₽
+              </div>
+            </div>
+            <div class="bg-[#F3F2F1] w-full h-[2px] mt-[24px]"></div>
+            <div>
+              <div class="flex justify-between items-center pt-[24px]">
+                <p class="text-[#8F8F8F] font-normal text-[16px] leading-[150%] tracking-[0%]">3 товара</p>
+                <div class="text-[#414141] font-normal text-[16px] leading-[150%] tracking-[0%]">258,10 ₽</div>
+              </div>
+              <div class="flex justify-between items-center pt-[10px]">
+                <p class="text-[#8F8F8F] font-normal text-[16px] leading-[150%] tracking-[0%]">Скидка</p>
+                <div class="text-[#FF6633] font-bold text-[16px] leading-[150%] tracking-[0%]">-8,01 ₽</div>
+              </div>
+            </div>
+            <div class="bg-[#F3F2F1] w-full h-[2px] mt-[24px]"></div>
+            <div>
+              <div class="flex justify-between items-center pt-[24px]">
+                <p class="text-[#8F8F8F] font-normal text-[16px] leading-[150%] tracking-[0%]">Итог</p>
+                <div class="text-[#414141] font-bold text-[24px] leading-[150%] tracking-[0%]">250,09 ₽ </div>
+              </div>
+              <div class="flex gap-[8px] items-center justify-center">
+                <div class="w-[24px] h-[11px] rounded-b-[100px] bg-[#70C05B]"></div>
+                <p class="text-[#70C05B] font-normal text-[12px] leading-[150%] tracking-[0%]">Вы получаете 100
+                  бонусов</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-center mt-[24px]">
+              <h3
+                class="w-[214px] h-[24px] rounded-[4px] bg-[#D80000] flex items-center justify-center text-[12px] font-normal leading-[150%] tracking-[0%] text-white">
+                Минимальная сумма заказа 1000р</h3>
+            </div>
+            <div class="flex items-center justify-center mt-[16px]">
+              <button
+                class="cursor-pointer w-[272px] h-[60px] rounded-[4px] bg-[#FCD5BA] flex items-center justify-center text-[#FF6633] text-[24px] font-normal leading-[150%] tracking-[0%]">Оформить
+                заказ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer></footer>
+
+</body>
+
+</html>
