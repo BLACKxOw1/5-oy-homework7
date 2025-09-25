@@ -9,7 +9,7 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
   </style>
-  <script src="../../js/csript.js"></script>
+  <script src="../../js/csript.js" defer></script>
 </head>
 
 <body class="font-[Rubik] bg-[#FBF8EC]">
@@ -151,19 +151,26 @@
     <section class="container w-[1208px] m-auto pt-[40px]">
       <div class="flex justify-between">
         <!-- 1-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]">
           <div class="relative">
-            <img src="../../images/main/ad29ef5cb5c10bd68b9f6dd7934d9a84ebc9b9cc.png" alt=""
-              class="w-[272px] h-[160px] object-cover object-center border-b rounded-[5px] border-gray-100">
+            <img src="../../images/main/ad29ef5cb5c10bd68b9f6dd7934d9a84ebc9b9cc.png"
+              alt="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»"
+              class="w-[272px] h-[160px] object-cover object-center border-b rounded-[5px] border-gray-100"
+              data-image="../../images/main/ad29ef5cb5c10bd68b9f6dd7934d9a84ebc9b9cc.png">
+
             <img data-id="1" src="../../images/main/heart.svg" alt="" onclick="getLikee(this)"
               class="like-btn absolute opacity-[50%] w-[24px] h-[24px] top-[8px] right-[8px] cursor-pointer">
+
             <div
               class="w-[56px] h-[32px] flex items-center justify-center cursor-help bg-[#FF6633] text-white rounded-[5px] absolute left-[10px] bottom-[10px]">
-              -50%</div>
+              -50%
+            </div>
           </div>
+
           <div class="w-[256px] h-[45px] m-auto ">
             <div class="flex justify-between items-center">
-              <p class="font-bold text-[18px] text-[#414141] leading-[150%] tracking-[0%]">44,50 ₽</p>
+              <p class="font-bold text-[18px] text-[#414141] leading-[150%] tracking-[0%]" data-price="44.50">44,50 ₽
+              </p>
               <p class="font-normal text-[16px] leading-[150%] tracking-[0%] text-[#606060 items-center]">50,50 ₽</p>
             </div>
             <div class="flex justify-between items-center">
@@ -171,10 +178,13 @@
               <p class="font-normal text-[12px] text-[#BFBFBF] leading-[150%] tracking-[0%]">Обычная</p>
             </div>
           </div>
+
           <div
-            class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141] leading-[150%] tracking-[0%]">
-            Г/Ц Блинчики с мясом вес, Узбекистан
+            class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141] leading-[150%] tracking-[0%]"
+            data-title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»">
+            Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»
           </div>
+
           <div class="w-[256px] h-[45px] m-auto pt-[8px]">
             <div class="py-[8px] flex gap-[5px]">
               <img src="../../images/main/star.svg" alt="">
@@ -183,7 +193,8 @@
               <img src="../../images/main/star 1.svg" alt="">
               <img src="../../images/main/star 1.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -191,122 +202,122 @@
         </div>
 
         <!-- 2-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]">
           <div class="relative">
-            <img src="../../images/main/426b682e3c7d59fec09bf772f11bc4d84b0d2a2a.png" alt=""
-              class="w-[272px] h-[160px] object-cover object-center border-b rounded-[5px] border-gray-100">
-            <img data-id="2" src="../../images/main/heart.svg" alt="" onclick="getLikee(this)"
+            <img src="../../images/main/426b682e3c7d59fec09bf772f11bc4d84b0d2a2a.png"
+              class="w-[272px] h-[160px] object-cover object-center border-b rounded-[5px] border-gray-100"
+              data-image="../../images/main/426b682e3c7d59fec09bf772f11bc4d84b0d2a2a.png">
+            <img data-id="2" src="../../images/main/heart.svg" onclick="getLikee(this)"
               class="like-btn absolute opacity-[50%] w-[24px] h-[24px] top-[8px] right-[8px] cursor-pointer">
             <div
               class="w-[56px] h-[32px] flex items-center justify-center cursor-help bg-[#FF6633] text-white rounded-[5px] absolute left-[10px] bottom-[10px]">
               -50%</div>
           </div>
-          <div class="w-[256px] h-[45px] m-auto ">
+          <div class="w-[256px] h-[45px] m-auto">
             <div class="flex justify-between items-center">
-              <p class="font-bold text-[18px] text-[#414141] leading-[150%] tracking-[0%]">44,50 ₽</p>
-              <p class="font-normal text-[16px] leading-[150%] tracking-[0%] text-[#606060 items-center]">50,50 ₽</p>
+              <p class="font-bold text-[18px] text-[#414141]" data-price="44.50">44,50 ₽</p>
+              <p class="font-normal text-[16px] text-[#606060]">50,50 ₽</p>
             </div>
             <div class="flex justify-between items-center">
-              <p class="font-normal text-[12px] text-[#BFBFBF] leading-[150%] tracking-[0%]">С картой</p>
-              <p class="font-normal text-[12px] text-[#BFBFBF] leading-[150%] tracking-[0%]">Обычная</p>
+              <p class="font-normal text-[12px] text-[#BFBFBF]">С картой</p>
+              <p class="font-normal text-[12px] text-[#BFBFBF]">Обычная</p>
             </div>
           </div>
-          <div
-            class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141] leading-[150%] tracking-[0%]">
+          <div class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141]"
+            data-title="Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное...">
             Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное...
           </div>
           <div class="w-[256px] h-[45px] m-auto pt-[8px]">
             <div class="py-[8px] flex gap-[5px]">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star 1.svg" alt="">
-              <img src="../../images/main/star 1.svg" alt="">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star 1.svg">
+              <img src="../../images/main/star 1.svg">
             </div>
-            <button onclick="setToMarket()"
-              class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
-              В корзину
-            </button>
+            <button onclick="setToMarket(this)"
+              class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white hover:bg-[#FF6633]">В
+              корзину</button>
           </div>
         </div>
 
         <!-- 3-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]">
           <div class="relative">
-            <img src="../../images/main/c3ebdb2953087affaab802491eed306dac7b151e (1).png" alt=""
-              class="w-[272px] h-[160px] object-contain object-center border-b rounded-[5px] border-gray-100">
-            <img data-id="3" src="../../images/main/heart.svg" alt="" onclick="getLikee(this)"
+            <img src="../../images/main/c3ebdb2953087affaab802491eed306dac7b151e (1).png"
+              class="w-[272px] h-[160px] object-contain object-center border-b rounded-[5px] border-gray-100"
+              data-image="../../images/main/c3ebdb2953087affaab802491eed306dac7b151e (1).png">
+            <img data-id="3" src="../../images/main/heart.svg" onclick="getLikee(this)"
               class="like-btn absolute opacity-[50%] w-[24px] h-[24px] top-[8px] right-[8px] cursor-pointer">
             <div
               class="w-[56px] h-[32px] flex items-center justify-center cursor-help bg-[#FF6633] text-white rounded-[5px] absolute left-[10px] bottom-[10px]">
               -50%</div>
           </div>
-          <div class="w-[256px] h-[45px] m-auto ">
+          <div class="w-[256px] h-[45px] m-auto">
             <div class="flex justify-between items-center">
-              <p class="font-bold text-[18px] text-[#414141] leading-[150%] tracking-[0%]">44,50 ₽</p>
-              <p class="font-normal text-[16px] leading-[150%] tracking-[0%] text-[#606060 items-center]">50,50 ₽</p>
+              <p class="font-bold text-[18px] text-[#414141]" data-price="44.50">44,50 ₽</p>
+              <p class="font-normal text-[16px] text-[#606060]">50,50 ₽</p>
             </div>
             <div class="flex justify-between items-center">
-              <p class="font-normal text-[12px] text-[#BFBFBF] leading-[150%] tracking-[0%]">С картой</p>
-              <p class="font-normal text-[12px] text-[#BFBFBF] leading-[150%] tracking-[0%]">Обычная</p>
+              <p class="font-normal text-[12px] text-[#BFBFBF]">С картой</p>
+              <p class="font-normal text-[12px] text-[#BFBFBF]">Обычная</p>
             </div>
           </div>
-          <div
-            class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141] leading-[150%] tracking-[0%]">
+          <div class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141]"
+            data-title="Колбаса сырокопченая МЯСНАЯ ИСТОРИЯ Сальчичон и Тоскан...">
             Колбаса сырокопченая МЯСНАЯ ИСТОРИЯ Сальчичон и Тоскан...
           </div>
           <div class="w-[256px] h-[45px] m-auto pt-[8px]">
             <div class="py-[8px] flex gap-[5px]">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
             </div>
-            <button onclick="setToMarket()"
-              class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
-              В корзину
-            </button>
+            <button onclick="setToMarket(this)"
+              class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white hover:bg-[#FF6633]">В
+              корзину</button>
           </div>
         </div>
 
         <!-- 4-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]">
           <div class="relative">
-            <img src="../../images/main/42e5bebec7f4a09ca6f08b72069d9e268e8e27c9.png" alt=""
-              class="w-[272px] h-[160px] object-contain border-b rounded-[5px] border-gray-100">
-            <img data-id="4" src="../../images/main/heart.svg" alt="" onclick="getLikee(this)"
+            <img src="../../images/main/42e5bebec7f4a09ca6f08b72069d9e268e8e27c9.png"
+              class="w-[272px] h-[160px] object-contain object-center border-b rounded-[5px] border-gray-100"
+              data-image="../../images/main/42e5bebec7f4a09ca6f08b72069d9e268e8e27c9.png">
+            <img data-id="4" src="../../images/main/heart.svg" onclick="getLikee(this)"
               class="like-btn absolute opacity-[50%] w-[24px] h-[24px] top-[8px] right-[8px] cursor-pointer">
             <div
               class="w-[56px] h-[32px] flex items-center justify-center cursor-help bg-[#FF6633] text-white rounded-[5px] absolute left-[10px] bottom-[10px]">
               -50%</div>
           </div>
-          <div class="w-[256px] h-[45px] m-auto ">
+          <div class="w-[256px] h-[45px] m-auto">
             <div class="flex justify-between items-center">
-              <p class="font-bold text-[18px] text-[#414141] leading-[150%] tracking-[0%]">44,50 ₽</p>
-              <p class="font-normal text-[16px] leading-[150%] tracking-[0%] text-[#606060 items-center]">50,50 ₽</p>
+              <p class="font-bold text-[18px] text-[#414141]" data-price="44.50">44,50 ₽</p>
+              <p class="font-normal text-[16px] text-[#606060]">50,50 ₽</p>
             </div>
             <div class="flex justify-between items-center">
-              <p class="font-normal text-[12px] text-[#BFBFBF] leading-[150%] tracking-[0%]">С картой</p>
-              <p class="font-normal text-[12px] text-[#BFBFBF] leading-[150%] tracking-[0%]">Обычная</p>
+              <p class="font-normal text-[12px] text-[#BFBFBF]">С картой</p>
+              <p class="font-normal text-[12px] text-[#BFBFBF]">Обычная</p>
             </div>
           </div>
-          <div
-            class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141] leading-[150%] tracking-[0%]">
+          <div class="w-[256px] h-[45px] m-auto py-[8px] font-normal text-[16px] text-[#414141]"
+            data-title="Сосиски вареные МЯСНАЯ ИСТОРИЯ Молочные и С сыро...">
             Сосиски вареные МЯСНАЯ ИСТОРИЯ Молочные и С сыро...
           </div>
           <div class="w-[256px] h-[45px] m-auto pt-[8px]">
             <div class="py-[8px] flex gap-[5px]">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star.svg" alt="">
-              <img src="../../images/main/star2.svg" alt="">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star.svg">
+              <img src="../../images/main/star2.svg">
             </div>
-            <button onclick="setToMarket()"
-              class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
-              В корзину
-            </button>
+            <button onclick="setToMarket(this)"
+              class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white hover:bg-[#FF6633]">В
+              корзину</button>
           </div>
         </div>
       </div>
@@ -324,7 +335,9 @@
     <section class="container w-[1208px] m-auto pt-[40px]">
       <div class="flex justify-between">
         <!-- 1-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»" data-price="599,99 ₽"
+          data-img="../../images/main/99cea554fb0392557de1c2a79808b1a718e015cf.png">
           <div class="relative">
             <img src="../../images/main/99cea554fb0392557de1c2a79808b1a718e015cf.png" alt=""
               class="w-[272px] h-[160px] object-contain border-b rounded-[5px] border-gray-100">
@@ -347,7 +360,7 @@
               <img src="../../images/main/star 1.svg" alt="">
               <img src="../../images/main/star 1.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -355,7 +368,9 @@
         </div>
 
         <!-- 2-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Колбаса сырокопченая МЯСНАЯ ИСТОРИЯ Сальчичон и Тоскан..." data-price="44,50 ₽"
+          data-img="../../images/main/c3ebdb2953087affaab802491eed306dac7b151e (1).png">
           <div class="relative">
             <img src="../../images/main/c3ebdb2953087affaab802491eed306dac7b151e (1).png" alt=""
               class="w-[272px] h-[160px] object-contain object-center border-b rounded-[5px] border-gray-100">
@@ -378,7 +393,7 @@
               <img src="../../images/main/star.svg" alt="">
               <img src="../../images/main/star.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -386,7 +401,9 @@
         </div>
 
         <!-- 3-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Сосиски вареные МЯСНАЯ ИСТОРИЯ Молочные и С сыро..." data-price="159,99 ₽"
+          data-img="../../images/main/42e5bebec7f4a09ca6f08b72069d9e268e8e27c9.png">
           <div class="relative">
             <img src="../../images/main/42e5bebec7f4a09ca6f08b72069d9e268e8e27c9.png" alt=""
               class="w-[272px] h-[160px] object-contain border-b rounded-[5px] border-gray-100">
@@ -409,7 +426,7 @@
               <img src="../../images/main/star 1.svg" alt="">
               <img src="../../images/main/star 1.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -417,7 +434,9 @@
         </div>
 
         <!-- 4-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное..." data-price="49,39 ₽"
+          data-img="../../images/main/426b682e3c7d59fec09bf772f11bc4d84b0d2a2a.png">
           <div class="relative">
             <img src="../../images/main/426b682e3c7d59fec09bf772f11bc4d84b0d2a2a.png" alt=""
               class="w-[272px] h-[160px] object-cover object-center border-b rounded-[5px] border-gray-100">
@@ -440,7 +459,7 @@
               <img src="../../images/main/star 1.svg" alt="">
               <img src="../../images/main/star 1.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -461,7 +480,9 @@
     <section class="container w-[1208px] m-auto pt-[40px]">
       <div class="flex justify-between">
         <!-- 1-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Комбайн КЗС-1218 «ДЕСНА-ПОЛЕСЬЕ GS12»" data-price="77,99 ₽"
+          data-img="../../images/main/770bb46b654c2c5455a57d70b59f1ba2f2b8817f.png">
           <div class="relative">
             <img src="../../images/main/770bb46b654c2c5455a57d70b59f1ba2f2b8817f.png" alt=""
               class="w-[272px] h-[160px] object-contain border-b rounded-[5px] border-gray-100">
@@ -484,7 +505,7 @@
               <img src="../../images/main/star 1.svg" alt="">
               <img src="../../images/main/star 1.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -492,7 +513,9 @@
         </div>
 
         <!-- 2-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Сосиски вареные МЯСНАЯ ИСТОРИЯ Молочные и С сыро..." data-price="159,99 ₽"
+          data-img="../../images/main/42e5bebec7f4a09ca6f08b72069d9e268e8e27c9.png">
           <div class="relative">
             <img src="../../images/main/42e5bebec7f4a09ca6f08b72069d9e268e8e27c9.png" alt=""
               class="w-[272px] h-[160px] object-contain border-b rounded-[5px] border-gray-100">
@@ -515,7 +538,7 @@
               <img src="../../images/main/star 1.svg" alt="">
               <img src="../../images/main/star 1.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -523,7 +546,9 @@
         </div>
 
         <!-- 3-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Колбаса сырокопченая МЯСНАЯ ИСТОРИЯ Сальчичон и Тоскан..." data-price="44,50 ₽"
+          data-img="../../images/main/99cea554fb0392557de1c2a79808b1a718e015cf.png">
           <div class="relative">
             <img src="../../images/main/99cea554fb0392557de1c2a79808b1a718e015cf.png" alt=""
               class="w-[272px] h-[160px] object-contain object-center border-b rounded-[5px] border-gray-100">
@@ -546,7 +571,7 @@
               <img src="../../images/main/star.svg" alt="">
               <img src="../../images/main/star.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -554,7 +579,9 @@
         </div>
 
         <!-- 4-card -->
-        <div class="w-[272px] h-[350px] bg-white rounded-[5px]">
+        <div class="product w-[272px] h-[350px] bg-white rounded-[5px]"
+          data-title="Молоко ПРОСТОКВАШИНО паст. питьевое цельное отборное..." data-price="49,39 ₽"
+          data-img="../../images/main/426b682e3c7d59fec09bf772f11bc4d84b0d2a2a.png">
           <div class="relative">
             <img src="../../images/main/426b682e3c7d59fec09bf772f11bc4d84b0d2a2a.png" alt=""
               class="w-[272px] h-[160px] object-cover object-center border-b rounded-[5px] border-gray-100">
@@ -577,7 +604,7 @@
               <img src="../../images/main/star 1.svg" alt="">
               <img src="../../images/main/star 1.svg" alt="">
             </div>
-            <button onclick="setToMarket()"
+            <button onclick="setToMarket(this)"
               class="text-[#70C05B] w-full h-[40px] cursor-pointer mt-[5px] border rounded-[5px] hover:text-white transition hover:bg-[#FF6633]">
               В корзину
             </button>
@@ -738,7 +765,6 @@
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
 </body>
 
 </html>
